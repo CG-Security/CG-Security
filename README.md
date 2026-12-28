@@ -67,6 +67,26 @@ This profile contains security-focused projects, documentation, and reference ma
 
 ## Repositories by Category
 
+### Cloud Security (Featured)
+
+**[AWS-Security-Labs](https://github.com/CG-Security/AWS-Security-Labs)** is my largest hands-on project: 32 AWS labs with step-by-step screenshots and security takeaways. They cover IAM, EC2, storage, load balancing, Auto Scaling, databases, and S3.
+
+| Area | Lab | What I did |
+|---|---|---|
+| IAM | [Using an IAM Role with EC2](https://github.com/CG-Security/AWS-Security-Labs/tree/main/lab05-iam-role-for-ec2) | Replaced stored access keys with temporary role credentials |
+| IAM | [Auditing IAM Access](https://github.com/CG-Security/AWS-Security-Labs/tree/main/lab06-iam-audit-reports) | Used a credential report to find and fix a user without MFA |
+| Network | [Securing a Load Balancer](https://github.com/CG-Security/AWS-Security-Labs/tree/main/lab18-securing-the-alb) | Blocked direct access to EC2 so traffic must go through the load balancer |
+| Compute | [Auto Scaling Policies](https://github.com/CG-Security/AWS-Security-Labs/tree/main/lab21-auto-scaling-policies) | Load-tested an instance and watched the group scale out |
+| Compute | [Custom Machine Images](https://github.com/CG-Security/AWS-Security-Labs/tree/main/lab14-amazon-machine-images) | Built a reusable server image for faster, consistent launches |
+| Encryption | [Encrypting an Existing EBS Volume](https://github.com/CG-Security/AWS-Security-Labs/tree/main/lab15-ebs-encryption) | Used snapshots and AWS KMS to encrypt unencrypted storage |
+| Encryption | [S3 Encryption](https://github.com/CG-Security/AWS-Security-Labs/tree/main/lab30-s3-encryption) | Compared SSE-S3 and SSE-KMS and tested changing an object's encryption |
+| Data access | [S3 Bucket Policies](https://github.com/CG-Security/AWS-Security-Labs/tree/main/lab25-s3-bucket-policy) | Showed how Block Public Access and bucket policies work together |
+| Data access | [S3 Presigned URLs](https://github.com/CG-Security/AWS-Security-Labs/tree/main/lab32-s3-presigned-urls) | Shared a private file with a temporary link |
+| Resilience | [S3 Cross-Region Replication](https://github.com/CG-Security/AWS-Security-Labs/tree/main/lab28-s3-replication) | Copied data to a second Region and tested how deletions replicate |
+| Monitoring | [S3 Event Notifications](https://github.com/CG-Security/AWS-Security-Labs/tree/main/lab29-s3-event-notifications) | Sent upload events to SQS and fixed the queue's access policy |
+
+[See all 32 labs](https://github.com/CG-Security/AWS-Security-Labs#labs)
+
 ### GRC and Security Operations
 
 - **Security-SOP-Runbooks**
@@ -88,11 +108,6 @@ This profile contains security-focused projects, documentation, and reference ma
 
 - **php2shell-audit-tools**
   PowerShell-based detection toolkit for finding vulnerable PHP installations on Windows hosts and scanning for indicators associated with the PHP2Shell remote code execution vulnerabilities (October 2026).
-
-### Cloud Security
-
-- **AWS-Security-Labs**
-  32 hands-on AWS labs with screenshots, covering IAM, EC2, EBS and S3 encryption, load balancing, Auto Scaling, RDS, and logging, with a focus on least privilege and secure configuration.
 
 ### Documentation and Reference
 
