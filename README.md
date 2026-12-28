@@ -96,7 +96,7 @@ This profile contains security-focused projects, documentation, and reference ma
 
 ### Documentation and Reference
 
-- **CISSP-Notes-Raw**
+- **CISSP-Study-Notes**
   Study notes covering architecture, governance, risk management, software security, network security, cloud concepts, and more.
 
 ---
