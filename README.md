@@ -106,6 +106,9 @@ This profile contains security-focused projects, documentation, and reference ma
 - **npm-axios-audit-tools**
   PowerShell-based detection toolkit for identifying npm installations, scanning for IOC artifacts, and auditing Node.js projects for compromised Axios package versions associated with the UNC1069 supply chain attack (March 2026).
 
+- **java4shell-audit-tools**
+  PowerShell-based detection toolkit for finding vulnerable Java runtimes on Windows hosts, including ones bundled with other software, and scanning for signs of exploitation of the Java4Shell remote code execution vulnerability (November 2026).
+
 - **php2shell-audit-tools**
   PowerShell-based detection toolkit for finding vulnerable PHP installations on Windows hosts and scanning for indicators associated with the PHP2Shell remote code execution vulnerabilities (October 2026).
 
