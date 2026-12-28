@@ -98,9 +98,6 @@ This profile contains security-focused projects, documentation, and reference ma
 - **ai-workplace-rollout**
   Case study on rolling out generative AI across a workplace, based on the NIST AI Risk Management Framework. Covers use cases, risk assessment, policy, vendor selection, pilot testing, staff enrollment, and monitoring, with reusable templates.
 
-- **enterprise-ai-governance**
-  Vendor-neutral GRC framework for auditing, controlling, and monitoring AI tool deployments in enterprise environments, mapped to the NIST AI Risk Management Framework.
-
 ### Application and Supply-Chain Security
 
 - **npm-shai-hulud-audit-tools**
