@@ -7,6 +7,7 @@
 
 [![NIST80053](https://img.shields.io/badge/Framework-NIST%20800--53-lightgrey)]()
 [![NISTCSF](https://img.shields.io/badge/Framework-NIST%20CSF-lightgrey)]()
+[![NISTAIRMF](https://img.shields.io/badge/Framework-NIST%20AI%20RMF-lightgrey)]()
 [![CIS](https://img.shields.io/badge/Framework-CIS%20Controls-lightgrey)]()
 [![AWS](https://img.shields.io/badge/Cloud-AWS-orange)]()
 
@@ -35,6 +36,13 @@ This profile contains security-focused projects, documentation, and reference ma
 - Risk analysis and operational security workflows
 - Alignment with NIST 800-53, NIST CSF, and CIS Controls
 
+### AI Governance and Adoption
+
+- AI use case review and risk assessment using NIST AI RMF 1.0
+- AI acceptable use policy and data handling rules
+- AI vendor evaluation and contract security requirements
+- Pilot testing, staff training, and enrollment planning
+
 ### Cloud Security
 
 - AWS IAM, MFA, identity boundaries, and least-privilege design
@@ -46,8 +54,9 @@ This profile contains security-focused projects, documentation, and reference ma
 
 - Software supply-chain risk identification
 - Dependency/package auditing workflows
-- Scripted scanning and validation tools (e.g., npm malicious package detection)
-- Secure coding and input validation examples
+- PowerShell tools to detect malicious npm packages and vulnerable Java and PHP versions
+- Indicator of compromise (IOC) scanning and incident documentation
+- Secure development and OWASP awareness training
 
 ### Operational Security and Tooling
 
@@ -95,7 +104,7 @@ This profile contains security-focused projects, documentation, and reference ma
 - **GRC-Practical-Checklists**
   Practical GRC checklists for access reviews, patching workflows, vendor assessments, system onboarding, and incident intake procedures.
 
-- **ai-workplace-rollout**
+- **enterprise-ai-adoption**
   Case study on rolling out generative AI across a workplace, based on the NIST AI Risk Management Framework. Covers use cases, risk assessment, policy, vendor selection, pilot testing, staff enrollment, and monitoring, with reusable templates.
 
 ### Application and Supply-Chain Security
