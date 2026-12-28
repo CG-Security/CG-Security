@@ -89,9 +89,6 @@ This profile contains security-focused projects, documentation, and reference ma
 - **php2shell-audit-tools**
   PowerShell-based detection toolkit for finding vulnerable PHP installations on Windows hosts and scanning for indicators associated with the PHP2Shell remote code execution vulnerabilities (October 2026).
 
-- **AppSec-Input-Validation**
-  Application security reference demonstrating secure input validation patterns and safe handling of untrusted data across common development scenarios.
-
 ### Cloud Security
 
 - **AWS-Security-Labs**
