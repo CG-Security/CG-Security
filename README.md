@@ -67,10 +67,14 @@ This profile contains security-focused projects, documentation, and reference ma
 
 ### Technical Tools and Languages
 
-- PowerShell and Python scripting
-- Splunk, Nessus, KACE, and CrowdStrike
-- AWS CLI and cloud automation fundamentals
-- Secure configuration baselines and environment hardening
+- **SIEM and log analysis:** Splunk
+- **Vulnerability scanning:** Nessus, Qualys
+- **Patch and endpoint management:** KACE, PDQ, Ivanti Neurons
+- **Endpoint protection:** Trend Micro Apex One and Deep Security
+- **Web and access security:** Zscaler
+- **Cloud:** AWS (IAM, EC2, S3, CloudWatch, CLI)
+- **Scripting:** PowerShell, Python
+- **Hardening:** Secure configuration baselines
 
 ---
 
