@@ -92,7 +92,7 @@ This profile contains security-focused projects, documentation, and reference ma
 ### Cloud Security
 
 - **AWS-Security-Labs**
-  Hands-on AWS security exercises focused on IAM fundamentals, secure password policy configuration, MFA requirements, access key management, and identity boundaries. Future labs will expand into EC2, S3, encryption, and automated auditing.
+  32 hands-on AWS labs with screenshots, covering IAM, EC2, EBS and S3 encryption, load balancing, Auto Scaling, RDS, and logging, with a focus on least privilege and secure configuration.
 
 ### Documentation and Reference
 
