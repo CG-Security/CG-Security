@@ -75,6 +75,9 @@ This profile contains security-focused projects, documentation, and reference ma
 - **GRC-Practical-Checklists**
   Practical GRC checklists for access reviews, patching workflows, vendor assessments, system onboarding, and incident intake procedures.
 
+- **enterprise-ai-governance**
+  Vendor-neutral GRC framework for auditing, controlling, and monitoring AI tool deployments in enterprise environments, mapped to the NIST AI Risk Management Framework.
+
 ### Application and Supply-Chain Security
 
 - **npm-shai-hulud-audit-tools**
@@ -82,6 +85,9 @@ This profile contains security-focused projects, documentation, and reference ma
 
 - **npm-axios-audit-tools**
   PowerShell-based detection toolkit for identifying npm installations, scanning for IOC artifacts, and auditing Node.js projects for compromised Axios package versions associated with the UNC1069 supply chain attack (March 2026).
+
+- **php2shell-audit-tools**
+  PowerShell-based detection toolkit for finding vulnerable PHP installations on Windows hosts and scanning for indicators associated with the PHP2Shell remote code execution vulnerabilities (October 2026).
 
 - **AppSec-Input-Validation**
   Application security reference demonstrating secure input validation patterns and safe handling of untrusted data across common development scenarios.
