@@ -103,13 +103,13 @@ This profile contains security-focused projects, documentation, and reference ma
 
 ### GRC and Security Operations
 
-- **Security-SOP-Runbooks**
+- **[Security-SOP-Runbooks](https://github.com/CG-Security/Security-SOP-Runbooks)**
   A complete library of security Standard Operating Procedures (SOPs) covering IAM, access reviews, patching, vendor onboarding/offboarding, vulnerability management, incident triage, audit evidence collection, and logging/monitoring. Includes a Templates folder for operational execution.
 
-- **GRC-Practical-Checklists**
+- **[GRC-Practical-Checklists](https://github.com/CG-Security/GRC-Practical-Checklists)**
   Practical GRC checklists for access reviews, patching workflows, vendor assessments, system onboarding, and incident intake procedures.
 
-- **enterprise-ai-adoption**
+- **[enterprise-ai-adoption](https://github.com/CG-Security/enterprise-ai-adoption)**
   Case study on rolling out generative AI across a workplace, based on the NIST AI Risk Management Framework. Covers use cases, risk assessment, policy, vendor selection, pilot testing, staff enrollment, and monitoring, with reusable templates.
 
 ### AI Security
@@ -122,21 +122,21 @@ This profile contains security-focused projects, documentation, and reference ma
 
 ### Application and Supply-Chain Security
 
-- **npm-shai-hulud-audit-tools**
+- **[npm-shai-hulud-audit-tools](https://github.com/CG-Security/npm-shai-hulud-audit-tools)**
   PowerShell-based detection toolkit for identifying Node.js installations and scanning for malicious npm packages associated with the Shai-Hulud supply-chain incident.
 
-- **npm-axios-audit-tools**
+- **[npm-axios-audit-tools](https://github.com/CG-Security/npm-axios-audit-tools)**
   PowerShell-based detection toolkit for identifying npm installations, scanning for IOC artifacts, and auditing Node.js projects for compromised Axios package versions associated with the UNC1069 supply chain attack (March 2026).
 
-- **java4shell-audit-tools**
+- **[java4shell-audit-tools](https://github.com/CG-Security/java4shell-audit-tools)**
   PowerShell-based detection toolkit for finding vulnerable Java runtimes on Windows hosts, including ones bundled with other software, and scanning for signs of exploitation of the Java4Shell remote code execution vulnerability (November 2026).
 
-- **php2shell-audit-tools**
+- **[php2shell-audit-tools](https://github.com/CG-Security/php2shell-audit-tools)**
   PowerShell-based detection toolkit for finding vulnerable PHP installations on Windows hosts and scanning for indicators associated with the PHP2Shell remote code execution vulnerabilities (October 2026).
 
 ### Documentation and Reference
 
-- **CISSP-Study-Notes**
+- **[CISSP-Study-Notes](https://github.com/CG-Security/CISSP-Study-Notes)**
   Study notes covering architecture, governance, risk management, software security, network security, cloud concepts, and more.
 
 ---
