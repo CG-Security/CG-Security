@@ -81,7 +81,7 @@ This profile contains security-focused projects, documentation, and reference ma
 
 ## Repositories by Category
 
-### Cloud Security (Featured)
+### Cloud Security
 
 **[AWS-Security-Labs](https://github.com/CG-Security/AWS-Security-Labs)** is my largest hands-on project: 32 AWS labs with step-by-step screenshots and security takeaways. They cover IAM, EC2, storage, load balancing, Auto Scaling, databases, and S3.
 
