@@ -42,6 +42,7 @@ This profile contains security-focused projects, documentation, and reference ma
 - AI acceptable use policy and data handling rules
 - AI vendor evaluation and contract security requirements
 - Pilot testing, staff training, and enrollment planning
+- Testing AI coding agents for indirect prompt injection
 
 ### Cloud Security
 
@@ -110,6 +111,14 @@ This profile contains security-focused projects, documentation, and reference ma
 
 - **enterprise-ai-adoption**
   Case study on rolling out generative AI across a workplace, based on the NIST AI Risk Management Framework. Covers use cases, risk assessment, policy, vendor selection, pilot testing, staff enrollment, and monitoring, with reusable templates.
+
+### AI Security
+
+- **[prompt-injection-lab](https://github.com/CG-Security/prompt-injection-lab)**
+  A safe, repeatable lab for testing whether AI coding agents obey instructions hidden in the files they read. Includes six harmless planted cases, a clean control, a check script, a locked-down Docker setup, and a results template. Built with Claude.
+
+- **[attack-explainer](https://github.com/CG-Security/attack-explainer)** ([live site](https://cg-security.github.io/attack-explainer/))
+  A website that explains vulnerabilities in plain English, with attack diagrams, step-by-step attack flows, CVSS breakdowns, and fixes. Reports are written with AI and link to their sources. Built with Claude.
 
 ### Application and Supply-Chain Security
 
