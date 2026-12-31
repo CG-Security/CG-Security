@@ -68,6 +68,7 @@ This profile contains security-focused projects, documentation, and reference ma
 
 ### Technical Tools and Languages
 
+- **GRC:** CISO Assistant (home lab)
 - **SIEM and log analysis:** Splunk
 - **Vulnerability scanning:** Nessus, Qualys
 - **Patch and endpoint management:** KACE, PDQ, Ivanti Neurons
@@ -102,6 +103,9 @@ This profile contains security-focused projects, documentation, and reference ma
 [See all 32 labs](https://github.com/CG-Security/AWS-Security-Labs#labs)
 
 ### GRC and Security Operations
+
+- **[grc-irm-home-lab](https://github.com/CG-Security/grc-irm-home-lab)**
+  Hands-on GRC lab in CISO Assistant for a fictional company. Scores 10 AI risks, maps them to NIST 800-53 controls, tests each control, and follows one failure through the fix, retest, and closure. Built with Claude.
 
 - **[Security-SOP-Runbooks](https://github.com/CG-Security/Security-SOP-Runbooks)**
   A complete library of security Standard Operating Procedures (SOPs) covering IAM, access reviews, patching, vendor onboarding/offboarding, vulnerability management, incident triage, audit evidence collection, and logging/monitoring. Includes a Templates folder for operational execution.
